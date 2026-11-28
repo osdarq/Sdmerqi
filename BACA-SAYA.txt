@@ -1,0 +1,11 @@
+SIM-SDM - paket GitHub Pages
+
+Isi folder:
+  index.html      halaman web
+  og-image.jpg    gambar pratinjau saat link dikirim di WhatsApp
+  assets/         logo dan foto gedung
+  .nojekyll       biarkan saja
+
+Sebelum diunggah: buka index.html, cari tulisan NAMAPENGGUNA (ada 3),
+ganti dengan nama akun GitHub Anda. Jika nama repositori bukan "sim-sdm",
+ganti juga "sim-sdm" di 3 baris yang sama.
